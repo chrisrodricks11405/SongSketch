@@ -89,3 +89,13 @@ npx vercel --prod
 | `←` (Left Arrow) | Move selection to previous slot |
 | `Backspace` / `Del` | Delete selected chord or note |
 | Grid Click | Add or delete melody note |
+
+## Cloud accounts and project storage
+
+SongSketch includes an optional Supabase integration for email/password accounts, Google OAuth, and private cloud project storage. The original local JSON open/save workflow remains available when cloud services are not configured.
+
+See [docs/CLOUD_SETUP.md](docs/CLOUD_SETUP.md) for Supabase setup, database migration, OAuth configuration, local development, and Vercel environment variables.
+
+Cloud storage requires a Supabase project and the public project URL and anon/publishable key configured as `VITE_SUPABASE_URL` and `VITE_SUPABASE_ANON_KEY`. Do not commit environment files or service-role keys. The database migration enables Row Level Security and scopes project operations to the authenticated owner.
+
+This is an initial cloud foundation, not a completed security certification. Apply the migration and test cross-account access, production email, OAuth consent, backups, and monitoring before public launch.
