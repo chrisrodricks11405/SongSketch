@@ -1,0 +1,20 @@
+.ss-account-overlay{position:fixed;inset:0;z-index:10000;display:grid;place-items:center;padding:20px;background:rgba(15,23,42,.58);backdrop-filter:blur(8px)}
+.ss-account-overlay[hidden],.ss-authenticated[hidden],.ss-auth-forms[hidden]{display:none}
+.ss-account-card{width:min(100%,440px);max-height:90vh;overflow:auto;padding:24px;border:1px solid var(--border-subtle);border-radius:18px;background:var(--bg-surface);color:var(--ink-primary);box-shadow:0 24px 70px rgba(0,0,0,.25)}
+.ss-account-heading,.ss-account-actions,.ss-project-list li{display:flex;align-items:center;justify-content:space-between;gap:10px}
+.ss-account-heading{margin-bottom:18px}.ss-account-heading h2{margin:0;font-size:1.35rem}
+.ss-account-eyebrow{margin:0 0 4px;color:var(--ink-muted);font-size:.68rem;letter-spacing:.12em;font-weight:700}
+.ss-account-close{border:0;background:transparent;color:inherit;font-size:1.7rem;cursor:pointer}
+.ss-account-message{min-height:1.25em;color:var(--ink-secondary);font-size:.88rem}.ss-account-message.is-error{color:var(--danger)}
+.ss-auth-forms label{display:grid;gap:6px;margin:12px 0;font-size:.85rem;font-weight:600}
+.ss-auth-forms input{width:100%;min-height:42px;padding:9px 11px;border:1px solid var(--border-strong);border-radius:8px;background:var(--bg-surface);color:inherit}
+.ss-account-actions{margin:14px 0;flex-wrap:wrap}.ss-google{width:100%}
+.ss-reset{display:block;margin:12px auto 0;border:0;background:transparent;color:var(--ink-secondary);text-decoration:underline;cursor:pointer}
+.ss-account-footnote{margin:20px 0 0;color:var(--ink-muted);font-size:.75rem;line-height:1.5}
+.ss-user-email{color:var(--ink-secondary);overflow-wrap:anywhere}
+.ss-authenticated h3{margin:22px 0 8px;font-size:.95rem}
+.ss-project-list{list-style:none;padding:0;margin:0;display:grid;gap:8px}
+.ss-project-list li{padding:8px 0;border-bottom:1px solid var(--border-subtle)}
+.ss-project-open{flex:1;min-width:0;border:0;padding:7px 0;text-align:left;color:inherit;background:transparent;cursor:pointer;overflow-wrap:anywhere}
+.ss-project-delete{border:0;background:transparent;color:var(--danger);cursor:pointer}
+.ss-account-card button:disabled{opacity:.55;cursor:wait}
